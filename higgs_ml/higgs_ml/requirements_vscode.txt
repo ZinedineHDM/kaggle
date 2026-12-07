@@ -1,0 +1,11 @@
+numpy
+pandas
+pyarrow
+matplotlib
+seaborn
+xgboost
+scikit-learn
+iminuit
+requests
+tabulate
+ipykernel
